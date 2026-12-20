@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471332359561",
+    "project_id": "ia-reservation-59308",
+    "storage_bucket": "ia-reservation-59308.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471332359561:android:9af54c059219ab50582558",
+        "android_client_info": {
+          "package_name": "com.example.ia_reservation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx56GiHgnbW35RIpJmMEh5liz27MzDAyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
