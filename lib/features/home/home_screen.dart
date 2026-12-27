@@ -1,3 +1,4 @@
+import '../booking/booking_screen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:material_ui/material_ui.dart';
@@ -28,6 +29,13 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Accueil'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.event),
+            tooltip: 'Réserver',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const BookingScreen()),
+            ),
+          ),
           IconButton(
             icon: const Icon(Icons.person),
             tooltip: 'Profil',
