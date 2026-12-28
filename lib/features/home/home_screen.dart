@@ -1,3 +1,4 @@
+import '../admin/admin_screen.dart';
 import '../booking/booking_screen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -29,6 +30,7 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Accueil'),
         actions: [
+          const AdminButton(),
           IconButton(
             icon: const Icon(Icons.event),
             tooltip: 'Réserver',
