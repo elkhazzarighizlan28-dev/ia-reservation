@@ -1,5 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:material_ui/material_ui.dart';
+import '../../core/theme.dart';
 import '../../services/auth_service.dart';
 import 'register_screen.dart';
 
@@ -69,18 +70,24 @@ class _LoginScreenState extends State<LoginScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Icon(Icons.smart_toy_rounded, size: 72),
-                  const SizedBox(height: 8),
-                  Text('Connexion',
-                      style: Theme.of(context).textTheme.headlineMedium),
+                  const BandeCreneaux(),
                   const SizedBox(height: 24),
+                  const Align(
+                    alignment: Alignment.centerLeft,
+                    child: Text('Réservez\nvotre salle',
+                        style: TextStyle(
+                            fontSize: 40,
+                            height: 1.05,
+                            fontWeight: FontWeight.w800)),
+                  ),
+                  const SizedBox(height: 32),
                   TextFormField(
                     controller: _email,
                     keyboardType: TextInputType.emailAddress,
                     decoration: const InputDecoration(
                       labelText: 'Email',
                       prefixIcon: Icon(Icons.email_outlined),
-                      border: OutlineInputBorder(),
+                      
                     ),
                     validator: (v) => (v == null || !v.contains('@'))
                         ? 'Email invalide'
@@ -93,7 +100,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     decoration: InputDecoration(
                       labelText: 'Mot de passe',
                       prefixIcon: const Icon(Icons.lock_outline),
-                      border: const OutlineInputBorder(),
+                      
                       suffixIcon: IconButton(
                         icon: Icon(
                             _hidden ? Icons.visibility : Icons.visibility_off),
