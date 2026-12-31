@@ -5,6 +5,7 @@ import '../../core/theme.dart';
 import '../../services/auth_service.dart';
 import '../admin/admin_screen.dart';
 import '../booking/booking_screen.dart';
+import '../chatbot/chatbot_screen.dart';
 import '../profil/profile_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -70,6 +71,8 @@ class HomeScreen extends StatelessWidget {
                 children: [Text('8h'), Text('18h')],
               ),
               const SizedBox(height: 24),
+              _ligne(context, 'Assistant',
+                  'Réserver en écrivant une phrase', const ChatbotScreen()),
               _ligne(context, 'Réserver une salle',
                   'Choisir un créneau et suivre vos demandes',
                   const BookingScreen()),
