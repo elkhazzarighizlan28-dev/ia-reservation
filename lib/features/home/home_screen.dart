@@ -5,6 +5,7 @@ import '../../core/theme.dart';
 import '../../services/auth_service.dart';
 import '../admin/admin_screen.dart';
 import '../booking/booking_screen.dart';
+import '../meetings/meetings_screen.dart';
 import '../chatbot/chatbot_screen.dart';
 import '../profil/profile_screen.dart';
 
@@ -76,6 +77,8 @@ class HomeScreen extends StatelessWidget {
               _ligne(context, 'Réserver une salle',
                   'Choisir un créneau et suivre vos demandes',
                   const BookingScreen()),
+              _ligne(context, 'Mes réunions',
+                  'Titre, participants et invitations', const MeetingsScreen()),
               _ligne(context, 'Mon profil', 'Modifier votre nom',
                   const ProfileScreen()),
             ],
